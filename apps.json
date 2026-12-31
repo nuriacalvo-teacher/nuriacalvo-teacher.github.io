@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-31",
   "teacher": {
     "name": "Nuria Calvo",
     "role": "Profesora de Inglés",
@@ -1072,6 +1072,106 @@
       "featured": false,
       "visible": false,
       "updated": "2026-05-08"
+    },
+    {
+      "id": "rephrasings",
+      "repo": "nuriacalvo-teacher/rephrasings",
+      "url": "https://nuriacalvo-teacher.github.io/rephrasings/",
+      "title": "Rephrasings",
+      "subtitle": "",
+      "description": "",
+      "content": "",
+      "kind": "app",
+      "exam": false,
+      "practiceUrl": "",
+      "practiceLabel": "",
+      "category": "grammar",
+      "skills": [
+        "grammar"
+      ],
+      "levels": [],
+      "tags": [],
+      "icon": "fa-shapes",
+      "accent": "indigo",
+      "status": "live",
+      "featured": false,
+      "visible": true,
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "phrasal-verbs",
+      "repo": "nuriacalvo-teacher/phrasal-verbs",
+      "url": "https://nuriacalvo-teacher.github.io/phrasal-verbs/",
+      "title": "Phrasal Verbs",
+      "subtitle": "",
+      "description": "",
+      "content": "",
+      "kind": "app",
+      "exam": false,
+      "practiceUrl": "",
+      "practiceLabel": "",
+      "category": "grammar",
+      "skills": [
+        "grammar"
+      ],
+      "levels": [],
+      "tags": [],
+      "icon": "fa-shapes",
+      "accent": "indigo",
+      "status": "live",
+      "featured": false,
+      "visible": true,
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "idioms",
+      "repo": "nuriacalvo-teacher/idioms",
+      "url": "https://nuriacalvo-teacher.github.io/idioms/",
+      "title": "Idioms",
+      "subtitle": "",
+      "description": "",
+      "content": "",
+      "kind": "app",
+      "exam": false,
+      "practiceUrl": "",
+      "practiceLabel": "",
+      "category": "grammar",
+      "skills": [
+        "grammar"
+      ],
+      "levels": [],
+      "tags": [],
+      "icon": "fa-shapes",
+      "accent": "indigo",
+      "status": "live",
+      "featured": false,
+      "visible": true,
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "collocations",
+      "repo": "nuriacalvo-teacher/collocations",
+      "url": "https://nuriacalvo-teacher.github.io/collocations/",
+      "title": "Collocations",
+      "subtitle": "",
+      "description": "",
+      "content": "",
+      "kind": "app",
+      "exam": false,
+      "practiceUrl": "",
+      "practiceLabel": "",
+      "category": "grammar",
+      "skills": [
+        "grammar"
+      ],
+      "levels": [],
+      "tags": [],
+      "icon": "fa-shapes",
+      "accent": "indigo",
+      "status": "live",
+      "featured": false,
+      "visible": true,
+      "updated": "2026-12-31"
     }
   ]
 }
