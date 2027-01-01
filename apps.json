@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "teacher": {
     "name": "Nuria Calvo",
     "role": "Profesora de Inglés",
@@ -1116,12 +1116,12 @@
       ],
       "levels": [],
       "tags": [],
-      "icon": "fa-shapes",
-      "accent": "indigo",
+      "icon": "fa-earth-europe",
+      "accent": "pink",
       "status": "live",
       "featured": false,
       "visible": true,
-      "updated": "2026-12-31"
+      "updated": "2027-01-01"
     },
     {
       "id": "idioms",
@@ -1141,12 +1141,12 @@
       ],
       "levels": [],
       "tags": [],
-      "icon": "fa-shapes",
-      "accent": "indigo",
+      "icon": "fa-toolbox",
+      "accent": "lime",
       "status": "live",
       "featured": false,
       "visible": true,
-      "updated": "2026-12-31"
+      "updated": "2027-01-01"
     },
     {
       "id": "collocations",
@@ -1166,12 +1166,12 @@
       ],
       "levels": [],
       "tags": [],
-      "icon": "fa-shapes",
-      "accent": "indigo",
+      "icon": "fa-flask",
+      "accent": "orange",
       "status": "live",
       "featured": false,
       "visible": true,
-      "updated": "2026-12-31"
+      "updated": "2027-01-01"
     }
   ]
 }
